@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EV Call privacy policy in English and Vietnamese.">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy Policy — EV Call</title>
+  <link rel="stylesheet" href="../assets/compliance.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="../" aria-label="EV Call compliance pages">
+        <span class="brand-mark" aria-hidden="true">EV</span>
+        <span class="brand-text">EV Call</span>
+      </a>
+      <nav class="header-links" aria-label="Compliance pages">
+        <a href="../privacy/" aria-current="page">Privacy</a>
+        <a href="../account-deletion/">Account deletion</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">Privacy policy</p>
+      <h1>How EV Call processes account, message, call and device data.</h1>
+      <p class="hero-subtitle">This policy explains what the service processes, why it is needed, which service providers are involved and what happens when an account is deleted.</p>
+      <span class="updated">Last updated: 26 December 2026</span>
+      <nav class="language-nav" aria-label="Language">
+        <a href="#english">English</a>
+        <a href="#vietnamese">Tiếng Việt</a>
+      </nav>
+    </section>
+
+    <main>
+      <section id="english" class="content-grid" aria-labelledby="english-title">
+        <article class="card soft">
+          <h2 id="english-title">English</h2>
+          <p>EV Call is a messaging and voice/video-calling service. This policy applies to the EV Call mobile applications and the backend service configured for the production deployment.</p>
+          <div class="notice">
+            <strong>In short:</strong> EV Call does not sell personal data, does not use advertising identifiers and does not show third-party advertising. Message and call features require server-side processing; EV Call should not be described as an end-to-end encrypted service unless the deployed version explicitly provides that capability.
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Information processed</h2>
+          <ul>
+            <li><strong>Account data:</strong> email address, username, display name, optional avatar, optional profile text and authentication credentials stored only as a password hash.</li>
+            <li><strong>Social graph:</strong> contacts, friend requests, blocks, conversations, group memberships and invitation state needed to deliver the service.</li>
+            <li><strong>User content:</strong> messages, reactions, attachments, voice notes, stickers/GIF selections and content that a user chooses to send.</li>
+            <li><strong>Call metadata:</strong> participants, call type, call state, timestamps and technical signaling data needed to establish or end a call.</li>
+            <li><strong>Device and notification data:</strong> device platform, push tokens and related identifiers used to deliver message and call notifications.</li>
+            <li><strong>Location content:</strong> location coordinates only when a user chooses to share a location in a conversation. Viewing a map preview may load map tiles from the configured map provider.</li>
+            <li><strong>Technical data:</strong> IP addresses, timestamps, diagnostic logs and security events needed for abuse prevention, reliability and operational debugging.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>How information is used</h2>
+          <ul>
+            <li>Authenticate users, maintain sessions and protect accounts.</li>
+            <li>Deliver messages, attachments, reactions, receipts, presence, calls and notifications.</li>
+            <li>Operate group, contact, privacy, blocking and account-management features.</li>
+            <li>Prevent brute-force attacks, spam, abuse and unauthorized access.</li>
+            <li>Operate, debug, secure and improve the service.</li>
+            <li>Comply with applicable legal obligations and enforce service rules where required.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Service providers and transport</h2>
+          <p>Depending on platform and deployment configuration, EV Call may use the following providers to operate the service:</p>
+          <ul>
+            <li><strong>Firebase Cloud Messaging</strong> for Android push notification delivery.</li>
+            <li><strong>Apple Push Notification service and PushKit</strong> for iOS notification and incoming-call delivery.</li>
+            <li><strong>LiveKit/WebRTC infrastructure</strong> configured by the service operator for voice/video signaling and media transport.</li>
+            <li><strong>Giphy</strong> when a user searches for or selects GIF content. GIF search is proxied through the EV Call backend, but the search query and resulting content selection are processed to provide the feature.</li>
+            <li><strong>OpenStreetMap tile infrastructure</strong> when a location preview is rendered. Opening an external map link may take the user to the selected map service.</li>
+          </ul>
+          <p>The service operator controls the backend hosting, database, media storage and LiveKit deployment. Transport encryption depends on the production HTTPS/WSS configuration.</p>
+        </article>
+
+        <article class="card">
+          <h2>Account deletion and retention</h2>
+          <p>Users can initiate permanent account deletion in the app at <strong>Settings → Delete account</strong> or through the methods listed on the <a href="../account-deletion/">account-deletion page</a>.</p>
+          <p>When deletion completes, the account can no longer sign in. Email, username, display identity, credentials, authentication sessions, push devices, contacts, friend requests, blocks, personal receipts/reactions and group memberships are removed or anonymized. Group ownership is transferred to a remaining member where possible; empty groups are deleted.</p>
+          <p>Messages and attachments already sent to other people may remain in those recipients' conversation history because they are part of the recipients' data. They no longer show the original account identity; the sender appears as <strong>Deleted account</strong>. Users can delete individual messages before deleting the account where the app provides that control.</p>
+          <p>Residual copies in operational logs or backups, where backups exist, are removed according to the operator's normal rotation schedule. Some records may be retained where required for security, fraud prevention, dispute handling or legal compliance.</p>
+        </article>
+
+        <article class="card">
+          <h2>Security</h2>
+          <p>The service uses password hashing, short-lived access tokens, refresh-token rotation/revocation, authenticated file access and rate limiting for sensitive endpoints. No online service can guarantee absolute security, but these controls are intended to reduce unauthorized access and abuse.</p>
+        </article>
+
+        <article class="card">
+          <h2>Contact and requests</h2>
+          <p>For privacy questions, account-deletion assistance or data requests, contact <a href="mailto:support@arl.id.vn">support@arl.id.vn</a>. Do not send your password by email. The operator may need to verify account ownership before acting on a request.</p>
+        </article>
+
+        <article class="card">
+          <h2>Changes to this policy</h2>
+          <p>This policy may be updated when product behavior, service providers or legal requirements change. The “last updated” date shows the current version. Continued use of the service after an update means the updated policy applies going forward.</p>
+        </article>
+      </section>
+
+      <hr class="divider">
+
+      <section id="vietnamese" class="content-grid" lang="vi" aria-labelledby="vietnamese-title">
+        <article class="card soft">
+          <h2 id="vietnamese-title">Tiếng Việt</h2>
+          <p>EV Call là dịch vụ nhắn tin và gọi thoại/video. Chính sách này áp dụng cho ứng dụng di động EV Call và backend được cấu hình cho môi trường production.</p>
+          <div class="notice">
+            <strong>Tóm tắt:</strong> EV Call không bán dữ liệu cá nhân, không dùng mã quảng cáo và không hiển thị quảng cáo bên thứ ba. Tính năng nhắn tin/gọi cần xử lý qua máy chủ; không nên mô tả EV Call là dịch vụ mã hoá đầu-cuối trừ khi phiên bản triển khai thật sự cung cấp khả năng đó.
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Dữ liệu được xử lý</h2>
+          <ul>
+            <li><strong>Dữ liệu tài khoản:</strong> email, tên đăng nhập, tên hiển thị, avatar tuỳ chọn, mô tả hồ sơ tuỳ chọn và thông tin xác thực chỉ lưu dưới dạng password hash.</li>
+            <li><strong>Đồ thị xã hội:</strong> danh bạ, lời mời kết bạn, chặn, hội thoại, thành viên nhóm và trạng thái lời mời cần để cung cấp dịch vụ.</li>
+            <li><strong>Nội dung người dùng:</strong> tin nhắn, reaction, tệp đính kèm, voice note, sticker/GIF và nội dung người dùng chủ động gửi.</li>
+            <li><strong>Metadata cuộc gọi:</strong> người tham gia, loại cuộc gọi, trạng thái, thời điểm và dữ liệu signalling kỹ thuật cần để thiết lập hoặc kết thúc cuộc gọi.</li>
+            <li><strong>Dữ liệu thiết bị/thông báo:</strong> nền tảng thiết bị, push token và identifier liên quan dùng để gửi thông báo tin nhắn/cuộc gọi.</li>
+            <li><strong>Nội dung vị trí:</strong> toạ độ vị trí chỉ khi người dùng chủ động chia sẻ trong hội thoại. Khi xem preview bản đồ, ứng dụng có thể tải map tile từ nhà cung cấp bản đồ được cấu hình.</li>
+            <li><strong>Dữ liệu kỹ thuật:</strong> địa chỉ IP, timestamp, log chẩn đoán và sự kiện bảo mật cần cho chống lạm dụng, độ tin cậy và xử lý sự cố.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Mục đích sử dụng</h2>
+          <ul>
+            <li>Xác thực người dùng, duy trì phiên đăng nhập và bảo vệ tài khoản.</li>
+            <li>Truyền tin nhắn, tệp đính kèm, reaction, receipt, presence, cuộc gọi và thông báo.</li>
+            <li>Vận hành nhóm, danh bạ, quyền riêng tư, chặn và quản lý tài khoản.</li>
+            <li>Chống brute-force, spam, lạm dụng và truy cập trái phép.</li>
+            <li>Vận hành, gỡ lỗi, bảo mật và cải thiện dịch vụ.</li>
+            <li>Tuân thủ nghĩa vụ pháp lý áp dụng khi cần.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Nhà cung cấp dịch vụ và truyền tải</h2>
+          <p>Tuỳ nền tảng và cấu hình triển khai, EV Call có thể dùng các bên sau để vận hành dịch vụ:</p>
+          <ul>
+            <li><strong>Firebase Cloud Messaging</strong> để gửi push notification trên Android.</li>
+            <li><strong>Apple Push Notification service và PushKit</strong> để gửi thông báo và cuộc gọi đến trên iOS.</li>
+            <li><strong>Hạ tầng LiveKit/WebRTC</strong> do người vận hành dịch vụ cấu hình cho signalling và truyền media thoại/video.</li>
+            <li><strong>Giphy</strong> khi người dùng tìm hoặc chọn GIF. Tìm kiếm GIF được proxy qua backend EV Call, nhưng truy vấn và lựa chọn nội dung vẫn được xử lý để cung cấp tính năng.</li>
+            <li><strong>Hạ tầng OpenStreetMap tile</strong> khi hiển thị preview vị trí. Nếu mở liên kết bản đồ bên ngoài, người dùng có thể được chuyển tới dịch vụ bản đồ đã chọn.</li>
+          </ul>
+          <p>Người vận hành dịch vụ kiểm soát backend hosting, database, media storage và triển khai LiveKit. Mã hoá kênh truyền phụ thuộc cấu hình HTTPS/WSS production.</p>
+        </article>
+
+        <article class="card">
+          <h2>Xoá tài khoản và lưu giữ dữ liệu</h2>
+          <p>Người dùng có thể bắt đầu xoá tài khoản vĩnh viễn trong app tại <strong>Cài đặt → Xoá tài khoản</strong> hoặc qua các phương thức tại <a href="../account-deletion/">trang xoá tài khoản</a>.</p>
+          <p>Khi việc xoá hoàn tất, tài khoản không thể đăng nhập. Email, tên đăng nhập, danh tính hiển thị, thông tin xác thực, phiên đăng nhập, thiết bị push, danh bạ, lời mời kết bạn, chặn, receipt/reaction cá nhân và membership nhóm sẽ bị xoá hoặc ẩn danh. Quyền sở hữu nhóm được chuyển cho thành viên còn lại khi có thể; nhóm trống sẽ bị xoá.</p>
+          <p>Tin nhắn và tệp đã gửi cho người khác có thể vẫn nằm trong lịch sử hội thoại của người nhận vì đó là dữ liệu của người nhận. Nội dung này không còn hiển thị danh tính tài khoản ban đầu; người gửi xuất hiện là <strong>Tài khoản đã xoá</strong> hoặc <strong>Deleted account</strong>. Người dùng có thể xoá từng tin nhắn trước khi xoá tài khoản nếu app cung cấp điều khiển đó.</p>
+          <p>Bản sao còn lại trong log vận hành hoặc backup, nếu có, sẽ được xoá theo lịch rotation thông thường của người vận hành. Một số bản ghi có thể được giữ lại nếu cần cho bảo mật, chống gian lận, xử lý tranh chấp hoặc nghĩa vụ pháp lý.</p>
+        </article>
+
+        <article class="card">
+          <h2>Bảo mật</h2>
+          <p>Dịch vụ dùng password hashing, access token ngắn hạn, rotation/revocation refresh token, truy cập file có xác thực và rate-limit cho endpoint nhạy cảm. Không dịch vụ trực tuyến nào bảo đảm an ninh tuyệt đối, nhưng các biện pháp này nhằm giảm truy cập trái phép và lạm dụng.</p>
+        </article>
+
+        <article class="card">
+          <h2>Liên hệ và yêu cầu dữ liệu</h2>
+          <p>Để hỏi về quyền riêng tư, được hỗ trợ xoá tài khoản hoặc yêu cầu dữ liệu, liên hệ <a href="mailto:support@arl.id.vn">support@arl.id.vn</a>. Không gửi mật khẩu qua email. Người vận hành có thể cần xác minh quyền sở hữu tài khoản trước khi xử lý yêu cầu.</p>
+        </article>
+
+        <article class="card">
+          <h2>Thay đổi chính sách</h2>
+          <p>Chính sách có thể được cập nhật khi hành vi sản phẩm, nhà cung cấp dịch vụ hoặc yêu cầu pháp lý thay đổi. Ngày “last updated” thể hiện phiên bản hiện tại. Việc tiếp tục sử dụng dịch vụ sau cập nhật nghĩa là chính sách mới áp dụng cho thời gian sau đó.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>EV Call compliance information · <a href="../account-deletion/">Account deletion</a></p>
+    </footer>
+  </div>
+</body>
+</html>
